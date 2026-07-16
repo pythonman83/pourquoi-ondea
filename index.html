@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="Pourquoi les TPE et PME choisissent Ondea Interventions plutôt que le papier ou une application web générique : preuve opposable, rapport PDF automatique, tournées optimisées, données locales, sans abonnement.">
+<meta name="author" content="Ondea Web Studio">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAF7F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0E14" media="(prefers-color-scheme: dark)">
+
+<script>
+/* Évite le Flash of Wrong Theme — s'exécute avant le rendu */
+(function () {
+  try {
+    let saved = localStorage.getItem('ondea.theme');
+    let prefersDark = matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+  } catch (_) {}
+})();
+</script>
+
+<title>Pourquoi Ondea Interventions — Argumentaire TPE &amp; PME</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap">
+
+
+<!-- Favicon principal -->
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+
+<!-- Version haute résolution -->
+<link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192x192.png">
+
+<!-- Option WebP moderne -->
+<link rel="icon" type="image/webp" href="/images/favicon-500x500.webp">
+
+<!-- Compatibilité Apple -->
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+
+<style>
+/* =====================================================================
+   ONDEA Web Studio — ARGUMENTAIRE · Système Obsidienne & Or
+   ===================================================================== */
+:root {
+  --bg: #FAF7F2;
+  --bg-alt: #F5F0E5;
+  --surface: #FFFFFF;
+  --surface-elev: #FDFBF6;
+  --surface-sunk: #F0EBE0;
+  --border: #D6CCB5;
+  --border-strong: #B8AA8C;
+  --text: #1F1A12;
+  --text-muted: #5A503F;
+  --text-faint: #8A7F6A;
+  --gold: #8B6F3D;
+  --gold-bright: #B8935A;
+  --gold-glow: rgba(139, 111, 61, 0.18);
+  --emerald: #1F6B4D;
+  --amber: #A8752A;
+  --crimson: #9A2A2A;
+  --shadow-sm: 0 2px 8px rgba(31, 26, 18, 0.06);
+  --shadow-md: 0 4px 20px rgba(31, 26, 18, 0.10);
+  --shadow-lg: 0 12px 40px rgba(31, 26, 18, 0.14);
+}
+[data-theme="dark"] {
+  --bg: #0A0E14;
+  --bg-alt: #0D1219;
+  --surface: #14181F;
+  --surface-elev: #1B2029;
+  --surface-sunk: #0F131A;
+  --border: #2A3341;
+  --border-strong: #3E4A5C;
+  --text: #F0EAD8;
+  --text-muted: #A69B85;
+  --text-faint: #6E6552;
+  --gold: #D4A574;
+  --gold-bright: #E8C99B;
+  --gold-glow: rgba(212, 165, 116, 0.22);
+  --emerald: #4DBF95;
+  --amber: #E8B85D;
+  --crimson: #E85F5F;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.6);
+}
+
+* { box-sizing: border-box; }
+html { font-size: 16px; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Atkinson Hyperlegible', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+p, li { font-size: 1.05rem; }
+
+h1, h2, h3, h4 { font-family: 'Playfair Display', Georgia, serif; color: var(--text); text-wrap: balance; }
+h1 { font-weight: 700; font-size: clamp(2.1rem, 5.2vw, 3.6rem); line-height: 1.08; letter-spacing: -0.018em; margin: 0; }
+h2 { font-weight: 600; font-size: clamp(1.7rem, 3.6vw, 2.35rem); line-height: 1.15; letter-spacing: -0.01em; margin: 0 0 0.6rem; }
+h3 { font-weight: 600; font-size: 1.3rem; margin: 0 0 0.4rem; }
+.mono { font-family: 'JetBrains Mono', 'Consolas', monospace; }
+
+::selection { background: var(--gold); color: var(--bg); }
+*:focus-visible { outline: 3px solid var(--gold-bright); outline-offset: 3px; border-radius: 2px; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--surface-sunk); }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--gold); }
+
+a { color: var(--gold); text-underline-offset: 3px; }
+
+/* ---- Fil d'or ---- */
+.gold-thread {
+  height: 1px; border: 0; margin: 0;
+  background: linear-gradient(90deg, transparent 0%, var(--gold) 20%, var(--gold-bright) 50%, var(--gold) 80%, transparent 100%);
+}
+
+/* ---- Éléments partagés ---- */
+.eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.95rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: inline-block;
+  margin-bottom: 0.9rem;
+}
+.wrap { width: min(1120px, 92vw); margin-inline: auto; }
+.section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
+.section-lead { color: var(--text-muted); max-width: 62ch; font-size: 1.12rem; }
+
+.btn {
+  border-radius: 3px;
+  padding: 0.85rem 1.6rem;
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+  border: 1px solid transparent;
+  transition: transform 0.15s ease, background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  display: inline-flex; align-items: center; gap: 0.55rem; justify-content: center;
+  cursor: pointer; text-decoration: none; font-family: inherit;
+}
+.btn:active { transform: translateY(1px); }
+.btn-gold { background: var(--gold); color: var(--bg); border-color: var(--gold); }
+.btn-gold:hover, .btn-gold:focus { background: var(--gold-bright); border-color: var(--gold-bright); }
+.btn-ghost { background: transparent; color: var(--text); border-color: var(--border-strong); }
+.btn-ghost:hover, .btn-ghost:focus { border-color: var(--gold); color: var(--gold); }
+
+/* ---- Barre de navigation ---- */
+.top-nav {
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  border-bottom: 1px solid var(--border);
+  padding: 0.7rem 1.25rem;
+  display: flex; align-items: center; gap: 1rem;
+  position: sticky; top: 0; z-index: 500;
+  backdrop-filter: blur(10px);
+}
+.brand { display: flex; align-items: center; gap: 0.7rem; }
+.brand-mark {
+  width: 40px; height: 40px; flex: none;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: var(--gold);
+  border: 1px solid var(--gold); border-radius: 3px;
+  background: var(--gold-glow);
+}
+.brand-name { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.2rem; }
+.brand-tagline {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.8rem;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold);
+}
+.nav-actions { margin-left: auto; display: flex; align-items: center; gap: 0.6rem; }
+.icon-btn {
+  background: transparent; border: 1px solid var(--border); color: var(--text);
+  width: 42px; height: 42px; border-radius: 3px;
+  display: inline-flex; align-items: center; justify-content: center;
+  cursor: pointer; transition: color 0.2s, background 0.2s, border-color 0.2s;
+}
+.icon-btn:hover { color: var(--gold); border-color: var(--gold); background: var(--gold-glow); }
+.nav-cta { display: inline-flex; }
+
+/* ---- Hero ---- */
+.hero {
+  position: relative; overflow: hidden;
+  padding: clamp(3.5rem, 9vw, 7rem) 0 clamp(2.5rem, 6vw, 4rem);
+  background:
+    radial-gradient(ellipse at top left, var(--gold-glow) 0%, transparent 45%),
+    radial-gradient(ellipse at bottom right, var(--gold-glow) 0%, transparent 45%),
+    var(--bg);
+}
+.hero-sub { color: var(--text-muted); font-size: 1.2rem; max-width: 58ch; margin: 1.4rem 0 2rem; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+.hero-note { margin-top: 1.4rem; color: var(--text-faint); font-size: 0.98rem; font-family: 'JetBrains Mono', monospace; }
+
+/* ---- Hero média : image premium (clair + sombre) ---- */
+.hero-top {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(1.5rem, 5vw, 3.5rem);
+  align-items: center;
+}
+.hero-copy { min-width: 0; }
+.hero-media { display: flex; justify-content: center; perspective: 1200px; }
+.hero-orb {
+  position: relative;
+  width: min(400px, 78%);
+  aspect-ratio: 1;
+  display: grid; place-items: center;
+  transform-style: preserve-3d;
+  animation: hero-orb-in 1.1s cubic-bezier(.19, 1, .22, 1) both;
+}
+/* Halo lumineux — teinté or, discret en clair, chaleureux en sombre */
+.hero-orb::after {
+  content: ''; position: absolute; inset: -16%; border-radius: 50%;
+  background:
+    radial-gradient(circle at 32% 30%, var(--gold-glow), transparent 58%),
+    radial-gradient(circle at 68% 72%, var(--gold-glow), transparent 60%);
+  filter: blur(30px); z-index: 0;
+  animation: hero-halo 6s ease-in-out infinite;
+}
+/* Anneau d'or rotatif (masque conique) */
+.hero-orb::before {
+  content: ''; position: absolute; inset: -5%; border-radius: 50%;
+  padding: 5px; z-index: 1;
+  background: conic-gradient(from 0deg, var(--gold-bright), var(--gold), transparent 30%, var(--gold) 62%, var(--gold-bright));
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+  animation: hero-ring 9s linear infinite; opacity: 0.9;
+}
+.hero-img {
+  position: relative; z-index: 2;
+  width: 90%; height: 90%;
+  border-radius: 50%; object-fit: cover; display: block;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  animation: hero-float 6s ease-in-out infinite;
+  transition: transform 0.5s cubic-bezier(.19, 1, .22, 1), box-shadow 0.5s ease;
+}
+.hero-media:hover .hero-img {
+  transform: translateZ(40px) rotateY(-6deg) rotateX(4deg) scale(1.03);
+  box-shadow: 0 22px 60px -12px var(--gold-glow), var(--shadow-lg);
+}
+@keyframes hero-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+@keyframes hero-ring  { to { transform: rotate(360deg); } }
+@keyframes hero-halo  { 0%, 100% { opacity: .7; transform: scale(1); } 50% { opacity: 1; transform: scale(1.05); } }
+@keyframes hero-orb-in {
+  from { opacity: 0; transform: translateX(42px) scale(.88) rotate(-4deg); }
+  to   { opacity: 1; transform: translateX(0) scale(1) rotate(0); }
+}
+
+.proof-row {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;
+  margin-top: clamp(2.5rem, 5vw, 3.5rem);
+}
+.proof {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  padding: 1.2rem 1.3rem; position: relative; overflow: hidden; box-shadow: var(--shadow-sm);
+}
+.proof::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--gold); }
+.proof .num {
+  font-family: 'Playfair Display', serif; font-weight: 700; font-size: 2.2rem;
+  color: var(--gold); line-height: 1;
+  background: linear-gradient(120deg, var(--gold), var(--gold-bright));
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+.proof .lbl { color: var(--text-muted); margin-top: 0.35rem; font-size: 1rem; }
+
+/* ---- Bandes alternées ---- */
+.band-alt { background: var(--bg-alt); border-block: 1px solid var(--border); }
+
+/* ---- Avant / Après (signature de la page) ---- */
+.ba-grid { display: grid; grid-template-columns: 1fr auto 1fr; gap: 0; align-items: stretch; margin-top: 2.5rem; }
+.ba-col { padding: 1.9rem; border: 1px solid var(--border); }
+.ba-before { background: var(--surface-sunk); border-radius: 12px 0 0 12px; }
+.ba-after {
+  background: var(--surface); border-radius: 0 12px 12px 0; border-left: 0;
+  box-shadow: var(--shadow-md); position: relative;
+}
+.ba-after::before { content: ''; position: absolute; inset: 0 0 auto 0; height: 3px; background: linear-gradient(90deg, var(--gold), var(--gold-bright)); border-radius: 0 12px 0 0; }
+.ba-spine {
+  width: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  color: var(--gold);
+}
+.ba-spine svg { width: 30px; height: 30px; }
+.ba-spine .thread { flex: 1; width: 1px; background: linear-gradient(180deg, transparent, var(--gold), transparent); }
+.ba-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 1rem; display: block; }
+.ba-before .ba-tag { color: var(--text-faint); }
+.ba-after .ba-tag { color: var(--gold); }
+.ba-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.9rem; }
+.ba-list li { display: flex; gap: 0.7rem; align-items: flex-start; line-height: 1.45; }
+.ba-list .ic { flex: none; margin-top: 0.15rem; }
+.ba-before .ic { color: var(--crimson); }
+.ba-after .ic { color: var(--emerald); }
+
+/* ---- Grille des atouts ---- */
+.plus-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.15rem; margin-top: 2.5rem; }
+.plus-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  padding: 1.6rem 1.7rem; box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.plus-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--gold); }
+.plus-head { display: flex; align-items: center; gap: 0.85rem; margin-bottom: 0.7rem; }
+.plus-ic {
+  width: 46px; height: 46px; flex: none; border-radius: 10px;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: var(--gold); background: var(--gold-glow); border: 1px solid var(--border);
+}
+.plus-ic svg { width: 24px; height: 24px; }
+.plus-idx { font-family: 'JetBrains Mono', monospace; color: var(--text-faint); font-size: 0.85rem; letter-spacing: 0.1em; margin-left: auto; }
+.plus-card h3 { margin: 0; font-size: 1.22rem; }
+.plus-card p { color: var(--text-muted); margin: 0; }
+.plus-card .gain {
+  display: inline-block; margin-top: 0.9rem; font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9rem; color: var(--emerald); letter-spacing: 0.03em;
+}
+
+/* ---- Tableau comparatif ---- */
+.cmp-scroll { overflow-x: auto; margin-top: 2.5rem; border-radius: 12px; border: 1px solid var(--border); }
+.cmp { width: 100%; border-collapse: collapse; min-width: 720px; background: var(--surface); }
+.cmp th, .cmp td { padding: 0.95rem 1.05rem; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+.cmp thead th {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--text-muted); font-weight: 600; background: var(--surface-sunk);
+}
+.cmp tbody th { font-weight: 700; color: var(--text); width: 26%; background: var(--surface-elev); font-size: 1rem; }
+.cmp .col-ondea { background: var(--gold-glow); border-inline: 1px solid var(--gold); }
+.cmp thead .col-ondea { color: var(--gold); font-weight: 700; }
+.cmp td.col-ondea { color: var(--text); font-weight: 600; }
+.cmp tbody tr:last-child th, .cmp tbody tr:last-child td { border-bottom: 0; }
+.cmp .muted { color: var(--text-faint); }
+.cmp .yes { color: var(--emerald); font-weight: 700; }
+
+/* ---- Objections ---- */
+.faq { margin-top: 2.5rem; display: grid; gap: 0.9rem; }
+.faq details {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  padding: 0 1.4rem; overflow: hidden;
+}
+.faq details[open] { border-color: var(--gold); box-shadow: var(--shadow-sm); }
+.faq summary {
+  cursor: pointer; list-style: none; padding: 1.15rem 0;
+  font-family: 'Playfair Display', serif; font-weight: 600; font-size: 1.18rem;
+  display: flex; align-items: center; gap: 0.8rem;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary .chev { margin-left: auto; color: var(--gold); transition: transform 0.2s ease; flex: none; }
+.faq details[open] summary .chev { transform: rotate(90deg); }
+.faq .faq-body { padding: 0 0 1.3rem; color: var(--text-muted); border-top: 1px solid var(--border); margin-top: -1px; padding-top: 1.1rem; }
+
+/* ---- CTA final ---- */
+.cta-final {
+  background: var(--surface); border: 1px solid var(--gold); border-radius: 16px;
+  padding: clamp(2.5rem, 6vw, 4rem); text-align: center; box-shadow: var(--shadow-lg);
+  position: relative; overflow: hidden;
+}
+.cta-final::before { content: ''; position: absolute; inset: 0 0 auto 0; height: 3px; background: linear-gradient(90deg, transparent, var(--gold), var(--gold-bright), var(--gold), transparent); }
+.cta-final h2 { margin-bottom: 0.8rem; }
+.cta-final p { color: var(--text-muted); max-width: 54ch; margin: 0 auto 1.8rem; font-size: 1.12rem; }
+.cta-final .hero-cta { justify-content: center; }
+
+/* ---- Footer ---- */
+.footer { border-top: 1px solid var(--border); padding: 2rem 0; color: var(--text-faint); }
+.footer .wrap { display: flex; flex-wrap: wrap; gap: 0.8rem 1.5rem; align-items: center; justify-content: space-between; }
+.footer .mono { font-size: 0.92rem; }
+
+/* ---- Révélation au défilement ---- */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.reveal.in { opacity: 1; transform: none; }
+
+/* ---- Responsive ---- */
+@media (max-width: 860px) {
+  .proof-row { grid-template-columns: 1fr; }
+  .plus-grid { grid-template-columns: 1fr; }
+  .ba-grid { grid-template-columns: 1fr; }
+  .ba-before { border-radius: 12px 12px 0 0; }
+  .ba-after { border-radius: 0 0 12px 12px; border-left: 1px solid var(--border); border-top: 0; }
+  .ba-after::before { border-radius: 0; }
+  .ba-spine { width: 100%; height: 56px; flex-direction: row; }
+  .ba-spine .thread { flex: 1; width: auto; height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+  .brand-tagline { display: none; }
+  .nav-cta { display: none; }
+}
+@media (max-width: 480px) {
+  .brand-name { font-size: 1.05rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; }
+  .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .plus-card:hover { transform: none; }
+}
+@media print {
+  .top-nav, .nav-actions, .cta-final .hero-cta, .hero-cta { display: none !important; }
+  .reveal { opacity: 1 !important; transform: none !important; }
+  body { background: #fff; color: #000; }
+}
+
+/* ---- Hero média : responsive + accessibilité ---- */
+@media (max-width: 860px) {
+  .hero-top { grid-template-columns: 1fr; text-align: center; }
+  .hero-media { order: -1; }
+  .hero-sub { margin-inline: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-orb, .hero-orb::before, .hero-orb::after, .hero-img { animation: none !important; }
+  .hero-media:hover .hero-img { transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<header class="top-nav">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 2L2 7v6c0 5 4 8 10 9 6-1 10-4 10-9V7L12 2z"/>
+        <path d="M9 12l2 2 4-4"/>
+      </svg>
+    </span>
+    <span>
+      <span class="brand-name">Ondea Interventions</span><br>
+      <span class="brand-tagline">Terrain · Traçabilité · Preuve</span>
+    </span>
+  </div>
+  <div class="nav-actions">
+    <a class="btn btn-ghost nav-cta" href="index.html">Ouvrir l'application</a>
+    <button class="icon-btn" id="themeToggle" aria-label="Basculer le thème clair / sombre" title="Basculer le thème">
+      <svg id="themeIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <div class="hero-copy">
+        <span class="eyebrow">Argumentaire · TPE &amp; PME</span>
+        <h1>Vos interventions terrain méritent mieux qu'un carnet, un stylo et un tableur.</h1>
+        <p class="hero-sub">
+          Ondea Interventions transforme chaque déplacement en une preuve nette et opposable : itinéraire optimisé,
+          signature du client, photos avant/après horodatées et rapport PDF généré tout seul. <br> Une application faite
+          pour les prestataires informatiques qui veulent gagner du temps et rassurer leurs clients — sans abonnement,
+          sans serveur, sans dépendre d'un cloud étranger.
+        </p>
+      </div>
+      <div class="hero-media">
+        <div class="hero-orb">
+          <img class="hero-img" src="images/favicon-500x500.webp"
+              alt="Pourquoi Ondea Interventions — argumentaire TPE et PME"
+              width="500" height="500" loading="eager" decoding="async">
+        </div>
+      </div>
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="index.html">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/></svg>
+        Essayer l'application
+      </a>
+      <a class="btn btn-ghost" href="#comparatif">Voir le comparatif</a>
+    </div>
+    <p class="hero-note">Aucune installation · fonctionne dans le navigateur · utilisable hors connexion sur le terrain</p>
+
+    <div class="proof-row">
+      <div class="proof reveal">
+        <div class="num">≈ 1 h 30</div>
+        <div class="lbl">de paperasse récupérée chaque jour grâce au rapport PDF automatique <span class="mono" style="color:var(--text-faint)">(estimation)</span></div>
+      </div>
+      <div class="proof reveal">
+        <div class="num">0 €</div>
+        <div class="lbl">d'abonnement mensuel <br> — vous possédez l'outil, pas un droit d'accès</div>
+      </div>
+      <div class="proof reveal">
+        <div class="num">100 %</div>
+        <div class="lbl">de vos données restent sur votre poste : <br> rien ne part vers un tiers</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LE CONSTAT (AVANT / APRÈS) ===================== -->
+<section class="section band-alt" id="constat">
+  <div class="wrap">
+    <span class="eyebrow reveal">Le constat terrain</span>
+    <h2 class="reveal">Ce qui coince aujourd'hui et ce qui change.</h2>
+    <p class="section-lead reveal">
+      Le papier se perd, le tableur ne prouve rien, et les grosses plateformes SaaS facturent chaque mois pour
+      des fonctions dont vous n'utilisez qu'un dixième. <br> Voici la même journée de travail, avant et après.
+    </p>
+
+    <div class="ba-grid reveal">
+      <div class="ba-col ba-before">
+        <span class="ba-tag">Avant · papier &amp; tableur</span>
+        <ul class="ba-list">
+          <li><span class="ic" aria-hidden="true">✕</span> Bon d'intervention gribouillé, parfois illisible, facile à égarer.</li>
+          <li><span class="ic" aria-hidden="true">✕</span> « Je n'ai jamais signé ça » — aucune preuve datée du passage.</li>
+          <li><span class="ic" aria-hidden="true">✕</span> Rapport retapé le soir au bureau : <br> 15 à 20 minutes par intervention.</li>
+          <li><span class="ic" aria-hidden="true">✕</span> Tournée improvisée, kilomètres et carburant en trop.</li>
+          <li><span class="ic" aria-hidden="true">✕</span> Photos éparpillées sur le téléphone, <br> sans lien avec le dossier.</li>
+        </ul>
+      </div>
+      <div class="ba-spine" aria-hidden="true">
+        <span class="thread"></span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        <span class="thread"></span>
+      </div>
+      <div class="ba-col ba-after">
+        <span class="ba-tag">Après · Ondea Interventions</span>
+        <ul class="ba-list">
+          <li><span class="ic" aria-hidden="true">✓</span> Fiche structurée, complète, retrouvée en deux secondes.</li>
+          <li><span class="ic" aria-hidden="true">✓</span> Signature du client capturée et horodatée sur place.</li>
+          <li><span class="ic" aria-hidden="true">✓</span> Rapport PDF généré automatiquement, à votre marque, avant de repartir.</li>
+          <li><span class="ic" aria-hidden="true">✓</span> Itinéraire tracé sur la carte : <br> La bonne route, du premier coup.</li>
+          <li><span class="ic" aria-hidden="true">✓</span> Photos avant/après attachées à l'intervention, <br> prêtes à envoyer.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LES ATOUTS ===================== -->
+<section class="section" id="atouts">
+  <div class="wrap">
+    <span class="eyebrow reveal">Les plus, en conditions réelles</span>
+    <h2 class="reveal">Huit atouts qui se ressentent dès la première tournée.</h2>
+    <p class="section-lead reveal">
+      Chaque fonction répond à un vrai frein du métier de prestataire informatique. <br> Pas de gadget : des minutes
+      gagnées, des litiges évités et des clients rassurés.
+    </p>
+
+    <div class="plus-grid">
+      <article class="plus-card reveal">
+        <div class="plus-head">
+          <span class="plus-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <h3>Carte interactive &amp; itinéraires</h3>
+          <span class="plus-idx">01</span>
+        </div>
+        <p>Visualisez toutes vos interventions sur une carte, <br> calculez l'itinéraire et regroupez les visites proches. <br> Fini les allers-retours inutiles.</p>
+        <span class="gain">↳ moins de km, moins de carburant, plus de rendez-vous par jour</span>
+      </article>
+
+      <article class="plus-card reveal">
+        <div class="plus-head">
+          <span class="plus-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17c3-4 5-4 8 0s5 4 8 0"/><path d="M3 12h.01"/><path d="M20 7l-2 2"/></svg></span>
+          <h3>Signature client horodatée</h3>
+          <span class="plus-idx">02</span>
+        </div>
+        <p>Le client valide l'intervention du bout du doigt, sur place. <br> La signature est datée et jointe au rapport : <br> La trace la plus solide qui soit.</p>
+        <span class="gain">↳ preuve opposable, litiges « ce n'était pas fait » réduits à néant</span>
+      </article>
+
+      <article class="plus-card reveal">
+        <div class="plus-head">
+          <span class="plus-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M8 5l1-2h6l1 2"/></svg></span>
+          <h3>Photos avant / après</h3>
+          <span class="plus-idx">03</span>
+        </div>
+        <p>Un cliché de l'état initial, un de l'état final, attachés à la fiche. <br> Vos images sont automatiquement allégées pour ne pas saturer le poste.</p>
+        <span class="gain">↳ transparence totale, votre travail valorisé noir sur blanc</span>
+      </article>
+
+      <article class="plus-card reveal">
+        <div class="plus-head">
+          <span class="plus-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="13" y2="17"/></svg></span>
+          <h3>Rapport PDF automatique</h3>
+          <span class="plus-idx">04</span>
+        </div>
+        <p>Une intervention terminée = un rapport propre, <br> complet et professionnel, généré en quelques secondes. <br> Prêt à imprimer ou à envoyer par mail.</p>
+        <span class="gain">↳ la corvée du soir supprimée, une image pro renvoyée au client</span>
+      </article>
+
+      <article class="plus-card reveal">
+        <div class="plus-head">
+          <span class="plus-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/><line x1="2" y1="2" x2="22" y2="22"/></svg></span>
+          <h3>Utilisable hors connexion</h3>
+          <span class="plus-idx">05</span>
+        </div>
+        <p>Local technique en sous-sol, zone blanche, box en panne : <br> L'application fonctionne dans le navigateur, données stockées localement. <br> Vous saisissez, tout est là au retour du réseau.</p>
+        <span class="gain">↳ aucune intervention bloquée par un mauvais réseau</span>
+      </article>
+
+      <article class="plus-card reveal">
+        <div class="plus-head">
+          <span class="plus-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <h3>Données chez vous, sans abonnement</h3>
+          <span class="plus-idx">06</span>
+        </div>
+        <p>Tout est enregistré sur votre poste (LocalStorage / IndexedDB). Aucune donnée client ne transite par un serveur tiers et aucun prélèvement mensuel : l'outil vous appartient.</p>
+        <span class="gain">↳ souveraineté des données, logique RGPD, budget maîtrisé</span>
+      </article>
+
+      <article class="plus-card reveal">
+        <div class="plus-head">
+          <span class="plus-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><rect x="7" y="10" width="3" height="8"/><rect x="12" y="6" width="3" height="12"/><rect x="17" y="13" width="3" height="5"/></svg></span>
+          <h3>Pilotage : équipe, messagerie, stats</h3>
+          <span class="plus-idx">07</span>
+        </div>
+        <p>Plusieurs techniciens, une messagerie interne et un tableau de bord statistique. <br> Le gérant voit d'un coup d'œil qui fait quoi et où en est l'activité.</p>
+        <span class="gain">↳ une vraie visibilité pour décider, sans logiciel de gestion lourd</span>
+      </article>
+
+      <article class="plus-card reveal">
+        <div class="plus-head">
+          <span class="plus-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>
+          <h3>Lisible par tous, partout</h3>
+          <span class="plus-idx">08</span>
+        </div>
+        <p>Mode clair et sombre, contraste renforcé, texte jamais inférieur à 1,05 rem = 4.2333 mm, conforme WCAG AAA. <br> Lisible en plein soleil comme en pleine nuit, y compris par un technicien malvoyant.</p>
+        <span class="gain">↳ confort réel sur mobile, tablette et poste fixe</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== COMPARATIF ===================== -->
+<section class="section band-alt" id="comparatif">
+  <div class="wrap">
+    <span class="eyebrow reveal">Face aux alternatives</span>
+    <h2 class="reveal">Papier, tableur, SaaS générique… ou Ondea Interventions.</h2>
+    <p class="section-lead reveal">
+      Le même besoin, quatre façons de le couvrir. <br> La différence n'est pas dans le nombre de fonctions,
+      mais dans ce qui compte vraiment sur le terrain : la preuve, le temps et le contrôle de vos données.
+    </p>
+
+    <div class="cmp-scroll reveal">
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th scope="col">Critère</th>
+            <th scope="col">Papier</th>
+            <th scope="col">Tableur (Excel)</th>
+            <th scope="col">Appli SaaS générique</th>
+            <th scope="col" class="col-ondea">Ondea Interventions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Preuve de passage</th>
+            <td class="muted">Bon signé, vite égaré</td>
+            <td class="muted">Aucune</td>
+            <td class="muted">En option, <br> souvent payante</td>
+            <td class="col-ondea"><span class="yes">Signature + photos horodatées</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Rapport client</th>
+            <td class="muted">Écrit à la main <br> (15–20 min)</td>
+            <td class="muted">Copier-coller manuel</td>
+            <td class="muted">Automatique mais standardisé</td>
+            <td class="col-ondea"><span class="yes">PDF auto, avec votre marque, en quelques secondes</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Optimisation des déplacements</th>
+            <td class="muted">Aucune</td>
+            <td class="muted">Aucune</td>
+            <td class="muted">Variable</td>
+            <td class="col-ondea"><span class="yes">Carte + itinéraires intégrés</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Fonctionne sans réseau</th>
+            <td class="muted">Oui <br> (mais sur papier)</td>
+            <td class="muted">Oui si fichier local</td>
+            <td class="muted">Non : dépend du cloud</td>
+            <td class="col-ondea"><span class="yes">Oui, hors connexion</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Coût dans la durée</th>
+            <td class="muted">Consommables + temps</td>
+            <td class="muted">Licence bureautique</td>
+            <td class="muted">Abonnement mensuel par utilisateur</td>
+            <td class="col-ondea"><span class="yes">Sans abonnement</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Où sont les données</th>
+            <td class="muted">Dans un classeur</td>
+            <td class="muted">Fichier <br> (parfois cloud)</td>
+            <td class="muted">Serveurs du prestataire, souvent hors UE</td>
+            <td class="col-ondea"><span class="yes">Sur votre poste, chez vous</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Déploiement</th>
+            <td class="muted">—</td>
+            <td class="muted">—</td>
+            <td class="muted">Comptes, paramétrage, formation</td>
+            <td class="col-ondea"><span class="yes">Un fichier, un navigateur, immédiat</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Lisibilité terrain</th>
+            <td class="muted">Selon l'écriture</td>
+            <td class="muted">Faible sur mobile</td>
+            <td class="muted">Variable</td>
+            <td class="col-ondea"><span class="yes">WCAG AAA, mode sombre, ≥ 1,05 rem = 4.2333 mm</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="hero-note reveal" style="margin-top:1.4rem">Comparatif indicatif : les offres SaaS varient. L'idée reste la même — vous gardez la maîtrise, sans loyer logiciel.</p>
+  </div>
+</section>
+
+<!-- ===================== ROI ===================== -->
+<section class="section" id="roi">
+  <div class="wrap">
+    <span class="eyebrow reveal">Le retour concret</span>
+    <h2 class="reveal">Ce que ça change, en chiffres du quotidien.</h2>
+    <p class="section-lead reveal">
+      Ordres de grandeur pour une petite structure réalisant 5 à 6 interventions par jour. <br> À ajuster selon votre activité —
+      mais la direction ne change pas.
+    </p>
+    <div class="proof-row" style="margin-top:2.5rem">
+      <div class="proof reveal">
+        <div class="num">− 90 %</div>
+        <div class="lbl">de temps sur la rédaction des rapports : <br> De ~15 min à quelques secondes par intervention.</div>
+      </div>
+      <div class="proof reveal">
+        <div class="num">≈ 30 h</div>
+        <div class="lbl">de travail administratif économisées par mois, réinvesties en interventions facturables.</div>
+      </div>
+      <div class="proof reveal">
+        <div class="num">↓ litiges</div>
+        <div class="lbl">signature + photos datées : <br> La contestation « travail non fait » devient très difficile à justifier.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== OBJECTIONS ===================== -->
+<section class="section band-alt" id="objections">
+  <div class="wrap">
+    <span class="eyebrow reveal">Les questions qu'on nous pose</span>
+    <h2 class="reveal">Objections levées, sans langue de bois.</h2>
+
+    <div class="faq">
+      <details class="reveal">
+        <summary>Mes données sont-elles en sécurité ?<span class="chev" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></span></summary>
+        <div class="faq-body">
+          Vos informations restent dans le navigateur du poste, en local. <br> Rien n'est envoyé vers un serveur externe ou un cloud tiers. <br> Vous êtes le seul à y accéder et vous pouvez exporter vos rapports PDF pour les archiver ailleurs. <br>
+          Contrepartie logique : la sauvegarde est de votre ressort. <br> En pratique, chaque rapport PDF exporté fait office d'archive
+          et vous pouvez conserver le poste ou une copie. <br> C'est le prix de la souveraineté : vos données ne dépendent de personne d'autre que vous. <br> Et si vous perdez le poste, vous perdez les données locales — mais pas les rapports PDF déjà exportés. <br> En option, vous pouvez nous demander la possibilité d'exporter toutes les données en un seul fichier pour archivage. <br> Et si vous voulez effacer toutes les données locales, un bouton le fait en un clic. <br> Vous gardez le contrôle. <br> Vous êtes le seul à décider de ce qui reste et de ce qui part.
+        </div>
+      </details>
+      <details class="reveal">
+        <summary>Faut-il un serveur ou un abonnement ?<span class="chev" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></span></summary>
+        <div class="faq-body">
+          Non. C'est une application autonome qui s'ouvre dans un navigateur moderne <br> Aucun serveur à administrer, aucune installation lourde,
+          aucun prélèvement mensuel. <br> Vous ouvrez le fichier et vous travaillez. <br> Idéal pour une TPE qui ne veut ni informatique complexe ni loyer logiciel.
+        </div>
+      </details>
+      <details class="reveal">
+        <summary>Mes techniciens vont-ils s'y perdre ?<span class="chev" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></span></summary>
+        <div class="faq-body">
+          L'interface suit le déroulé naturel d'une intervention : <br> On saisit, on prend les photos, on fait signer, on génère le rapport. <br>
+          Textes larges, gros boutons, mode sombre pour le soir : <br> La prise en main se fait en une tournée, sans formation dédiée.
+        </div>
+      </details>
+      <details class="reveal">
+        <summary>Est-ce que ça remplace ma facturation ou ma compta ?<span class="chev" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></span></summary>
+        <div class="faq-body">
+          Ce n'est pas son rôle et c'est volontaire. <br> Ondea Interventions couvre le terrain : <br> La traçabilité, la preuve et le rapport. <br>
+          Le rapport PDF s'intègre ensuite à votre circuit habituel (devis, facture, dossier client) <br> sans vous imposer un gros ERP, ERP signifie Enterprise Resource Planning <br> (en français : Planification des Ressources de l’Entreprise) dont vous n'avez pas besoin.
+        </div>
+      </details>
+      <details class="reveal">
+        <summary>Et si je travaille déjà avec Excel ?<span class="chev" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></span></summary>
+        <div class="faq-body">
+          Excel liste, mais ne prouve pas et ne cartographie pas. <br> Il ne capte pas de signature, n'attache pas de photo à une fiche
+          et ne produit pas un rapport client présentable en un clic. <br> Ondea reprend ce que le tableur ne sait pas faire, là où ça compte : sur place, devant le client.
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA FINAL ===================== -->
+<section class="section">
+  <div class="wrap">
+    <div class="cta-final reveal">
+      <span class="eyebrow">Prêt à essayer</span>
+      <h2>Transformez chaque déplacement en preuve nette.</h2>
+      <p>
+        Ouvrez l'application, saisissez une intervention de démonstration, <br> faites signer, générez le rapport. <br>
+        Vous verrez la différence avant la fin de votre pause-café.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="index.html">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/></svg>
+          Ouvrir Ondea Interventions
+        </a>
+        <a class="btn btn-ghost" href="#atouts">Revoir les atouts</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <hr class="gold-thread">
+  <div class="wrap" style="margin-top:2rem">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7v6c0 5 4 8 10 9 6-1 10-4 10-9V7L12 2z"/><path d="M9 12l2 2 4-4"/></svg>
+      </span>
+      <span class="mono">Ondea Web Studio · Draguignan</span>
+    </div>
+    <span class="mono">© <span id="year"></span> · Terrain · Traçabilité · Preuve</span>
+  </div>
+</footer>
+
+<script>
+/* ---- Thème : partagé avec l'application (clé ondea.theme) ---- */
+var LS_THEME = 'ondea.theme';
+function applyTheme(theme) {
+  document.documentElement.setAttribute('data-theme', theme);
+  var icon = document.getElementById('themeIcon');
+  if (icon) {
+    icon.outerHTML = theme === 'dark'
+      ? '<svg id="themeIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>'
+      : '<svg id="themeIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>';
+  }
+  try { localStorage.setItem(LS_THEME, theme); } catch (_) {}
+}
+document.getElementById('themeToggle').addEventListener('click', function () {
+  var current = document.documentElement.getAttribute('data-theme');
+  applyTheme(current === 'dark' ? 'light' : 'dark');
+});
+(function initTheme() {
+  var saved = null;
+  try { saved = localStorage.getItem(LS_THEME); } catch (_) {}
+  var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  applyTheme(saved || (prefersDark ? 'dark' : 'light'));
+})();
+
+/* ---- Année ---- */
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ---- Révélation au défilement ---- */
+(function () {
+  var els = document.querySelectorAll('.reveal');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) {
+    els.forEach(function (el) { el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(function (el) { io.observe(el); });
+})();
+</script>
+
+<!-- Bouton Retour en Haut -->
+<button id="scrollToTopBtn" title="Retour en haut" style="display: none !important;">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 15l-6-6-6 6"/>
+  </svg>
+</button>
+
+<!-- Sons Web Audio (exemples en base64, à remplacer) -->
+<audio id="clickSound" src="audio/bas.mp3" preload="auto"></audio>
+<audio id="topSound" src="audio/haut.mp3" preload="auto"></audio>
+
+<script>
+  // Sélection des éléments
+  const scrollToTopBtn = document.getElementById("scrollToTopBtn");
+  const clickSound = document.getElementById("clickSound");
+  const topSound = document.getElementById("topSound");
+
+  // Afficher/Masquer le bouton selon le scroll
+  window.addEventListener("scroll", () => {
+    if (window.pageYOffset > 300) {
+      scrollToTopBtn.style.display = "block";
+    } else {
+      scrollToTopBtn.style.display = "none";
+    }
+  });
+
+  // Fonction pour remonter avec effet d'ascenseur
+  function scrollToTop() {
+    clickSound.currentTime = 0;
+    clickSound.play();
+
+    const start = window.pageYOffset;
+    const duration = 2000; // Durée en ms
+    const startTime = performance.now();
+
+    function animateScroll(currentTime) {
+      const elapsed = currentTime - startTime;
+      const progress = Math.min(elapsed / duration, 1);
+      const easeInOutQuad = progress < 0.5 ? 2 * progress * progress : -1 + (4 - 2 * progress) * progress;
+
+      window.scrollTo(0, start * (1 - easeInOutQuad));
+
+      if (progress < 1) {
+        requestAnimationFrame(animateScroll);
+      } else {
+        topSound.currentTime = 0;
+        topSound.play();
+      }
+    }
+
+    requestAnimationFrame(animateScroll);
+  }
+
+  // Événement au clic sur le bouton
+  scrollToTopBtn.addEventListener("click", scrollToTop);
+</script>
+
+<style>
+  /* Style du bouton (avec !important pour éviter les conflits) */
+  #scrollToTopBtn {
+    position: fixed !important;
+    bottom: 20px !important;
+    right: 20px !important;
+    width: 50px !important;
+    height: 50px !important;
+    border: none !important;
+    border-radius: 50% !important;
+    background: var(--amber) !important;
+    color: white !important;
+    cursor: pointer !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3) !important;
+    z-index: 9999 !important;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.3s ease !important;
+  }
+
+  #scrollToTopBtn:hover {
+    background: var(--gold-bright) !important;
+    transform: translateY(-3px) !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4) !important;
+  }
+
+  #scrollToTopBtn svg {
+    width: 24px !important;
+    height: 24px !important;
+    transition: transform 0.3s ease !important;
+  }
+
+  #scrollToTopBtn:hover svg {
+    transform: translateY(-2px) !important;
+  }
+
+  /* Animation d'apparition */
+  #scrollToTopBtn {
+    animation: fadeInUp 0.5s ease forwards !important;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>
+</body>
+</html>
